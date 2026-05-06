@@ -77,7 +77,7 @@ export default function ListScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#f2f4f7',
     paddingTop: 50,
   },
 
@@ -85,76 +85,95 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingHorizontal: 20,
+    paddingVertical: 16,
+    backgroundColor: '#ffffff',
     borderBottomWidth: 1,
-    borderColor: '#ddd',
-    backgroundColor: '#fff',
+    borderBottomColor: '#e5e7eb',
   },
 
   headerTitle: {
-    fontSize: 18,
-    fontWeight: 'bold',
+    fontSize: 24,
+    fontWeight: '700',
+    color: '#111827',
   },
 
   tambah: {
-    backgroundColor: '#007bff',
-    paddingHorizontal: 12,
-    paddingVertical: 6,
+    backgroundColor: '#2563eb',
+    paddingHorizontal: 18,
+    paddingVertical: 10,
+    borderRadius: 12,
+    elevation: 2,
   },
+
   tambahText: {
     color: '#fff',
-    fontWeight: 'bold',
-    fontSize: 13,
+    fontWeight: '600',
+    fontSize: 14,
   },
+
   item: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#fff',
-    paddingVertical: 12,
-    paddingHorizontal: 16,
-    marginTop: 6,
-    marginHorizontal: 10,
-    borderRadius: 8,
-    elevation: 2,
-    marginBottom: 30,
-  },
-  number: {
-    fontWeight: 'bold',
-    fontSize: 16,
-    width: 30,
-    color: '#333',
-  },
-  info: {
-    flex: 1,
-    marginLeft: 8,
-  },
-  name: {
-    fontWeight: 'bold',
-    fontSize: 16,
-    color: '#222',
-  },
-  phone: {
-    fontSize: 13,
-    color: '#666',
-    marginTop: 2,
-  },
-  badge: {
-    paddingHorizontal: 30,
-    paddingVertical: 10,
-    // justifyContent: 'center',
-    alignItems: 'center',
+    marginHorizontal: 16,
+    marginTop: 14,
+    padding: 16,
+
+    shadowColor: '#000',
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+    shadowOpacity: 0.08,
+    shadowRadius: 5,
+
+    elevation: 3,
   },
 
+  number: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: '#6b7280',
+    marginRight: 12,
+  },
+
+  info: {
+    flex: 1,
+  },
+
+  name: {
+    fontSize: 17,
+    fontWeight: '700',
+    color: '#111827',
+    marginBottom: 4,
+  },
+
+  phone: {
+    fontSize: 13,
+    color: '#6b7280',
+    marginTop: 2,
+  },
+
+  badge: {
+    width: 72,
+    height: 42,
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+},
+
   married: {
-    backgroundColor: '#ff9500',
+    backgroundColor: '#f59e0b',
   },
+
   single: {
-    backgroundColor: '#28a745',
+    backgroundColor: '#10b981',
   },
+
   badgeText: {
     color: '#fff',
-    fontWeight: 'bold',
-    fontSize: 16,
+    fontWeight: '700',
+    fontSize: 15,
   },
 });

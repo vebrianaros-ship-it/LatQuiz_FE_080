@@ -221,82 +221,96 @@ const handleDelete = async () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#f3f4f6',
     paddingTop: 50,
   },
 
   kembali: {
-    backgroundColor: '#007bff',
-    paddingHorizontal: 12,
-    paddingVertical: 6,
+    marginHorizontal: 16,
+    marginBottom: 16,
+    alignSelf: 'flex-start',
+    backgroundColor: '#e5e7eb',
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+    borderRadius: 10,
   },
 
   backText: {
-    color: '#000000',
-    fontSize: 16,
+    color: '#111827',
+    fontWeight: '600',
+    fontSize: 14,
   },
 
   card: {
     backgroundColor: '#fff',
-    marginHorizontal: 15,
-    padding: 20,
-    borderRadius: 10,
-    elevation: 3,
+    marginHorizontal: 16,
+    padding: 22,
+    borderRadius: 20,
 
+    shadowColor: '#000',
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+    shadowOpacity: 0.08,
+    shadowRadius: 5,
+
+    elevation: 4,
+    marginBottom: 30,
   },
 
   label: {
-    fontWeight: 'bold',
-    marginBottom: 4,
-    marginTop: 10,
-    color: '#333',
+    fontSize: 14,
+    fontWeight: '700',
+    color: '#374151',
+    marginBottom: 8,
+    marginTop: 14,
   },
 
   input: {
     borderWidth: 1,
-    borderColor: '#ccc',
-    borderRadius: 6,
-    paddingHorizontal: 10,
-    paddingVertical: 8,
+    borderColor: '#d1d5db',
+    borderRadius: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
     fontSize: 14,
-    backgroundColor: '#fafafa',
+    backgroundColor: '#f9fafb',
+    color: '#111827',
   },
 
   tambah: {
-    backgroundColor: '#00ccff',
-    padding: 16,
-    borderRadius: 10,
+    backgroundColor: '#2563eb',
+    paddingVertical: 16,
+    borderRadius: 14,
     alignItems: 'center',
-    marginTop: 24,
+    marginTop: 28,
   },
 
   actionRow: {
     flexDirection: 'row',
-    justifyContent: 'space-between',
-    marginTop: 20,
-    gap: 10,
+    marginTop: 28,
+    gap: 12,
   },
+
   edit: {
-    backgroundColor: '#ff9500',
-    padding: 16,
-    borderRadius: 10,
-    alignItems: 'center',
-    marginTop: 24,
     flex: 1,
-    marginRight: 5,
+    backgroundColor: '#f59e0b',
+    paddingVertical: 16,
+    borderRadius: 14,
+    alignItems: 'center',
   },
+
   hapus: {
-    backgroundColor: '#dc3545',
-    padding: 16,
-    borderRadius: 10,
-    alignItems: 'center',
-    marginTop: 24,
     flex: 1,
-    marginRight: 5,
+    backgroundColor: '#ef4444',
+    paddingVertical: 16,
+    borderRadius: 14,
+    alignItems: 'center',
   },
+
   btnText: {
     color: '#fff',
-    fontWeight: 'bold',
-    fontSize: 16,
+    fontWeight: '700',
+    fontSize: 15,
   },
 });
